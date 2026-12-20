@@ -1,3 +1,8 @@
+> **Problem:** Outbound calling wastes time on low-potential customers with no prioritization.
+> **Solution:** ML predicts return probability and scores leads; the best leads get automated Retell AI voice calls, with post-call analysis triggering the next action.
+> **Stack:** Python · Machine Learning (Random Forest) · Retell AI · n8n · WhatsApp/WATI · SQL
+> **Built by:** [Yahya Nada](https://www.linkedin.com/in/yahya-nada/) — AI Specialist, Al Khobar, Saudi Arabia
+
 # ☎️ AI Voice Sales & Lead Prioritization System
 
 An end-to-end AI-powered outbound sales system combining **Machine Learning**, **Voice AI**, and **n8n automation** to identify high-potential customers, prioritize sales opportunities, automatically initiate AI voice calls, analyze call outcomes, and trigger the appropriate next action.
